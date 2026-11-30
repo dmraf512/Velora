@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Deep Emerald Money/Wallet Backdrop -->
+    <path
+        android:fillColor="#065F46"
+        android:pathData="M0,0h48v48h-48z" />
+    <path
+        android:fillColor="#047857"
+        android:pathData="M0,0 L48,0 L48,22 C35,14 14,16 0,25 Z" />
+    <!-- Back Banknote Layer -->
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M10,14 L34,10 C35.5,9.7 36.9,10.7 37.2,12.2 L38.6,19.8 L11.4,24.4 L9.2,16.5 C8.9,15.2 9.2,14.2 10,14 Z" />
+    <!-- Front Crisp Emerald Banknote Layer -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M8,18 L36,18 C37.7,18 39,19.3 39,21 L39,34 C39,35.7 37.7,37 36,37 L8,37 C6.3,37 5,35.7 5,34 L5,21 C5,19.3 6.3,18 8,18 Z" />
+    <!-- Inner Banknote Frame -->
+    <path
+        android:strokeColor="#A7F3D0"
+        android:strokeWidth="1.4"
+        android:fillColor="#00000000"
+        android:pathData="M9.5,21.5 L34.5,21.5 L34.5,33.5 L9.5,33.5 Z" />
+    <!-- Center Banknote Medallion -->
+    <path
+        android:fillColor="#ECFDF5"
+        android:pathData="M21.5,27.5 m-4.0,0 a4.0,4.0 0 1,0 8.0,0 a4.0,4.0 0 1,0 -8.0,0" />
+    <path
+        android:fillColor="#059669"
+        android:pathData="M21.5,27.5 m-1.8,0 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0" />
+    <!-- Gleaming Gold Coin Accent -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M36.5,33.5 m-6.5,0 a6.5,6.5 0 1,0 13.0,0 a6.5,6.5 0 1,0 -13.0,0" />
+    <path
+        android:fillColor="#FDE68A"
+        android:pathData="M36.5,33.5 m-4.4,0 a4.4,4.4 0 1,0 8.8,0 a4.4,4.4 0 1,0 -8.8,0" />
+    <path
+        android:fillColor="#B45309"
+        android:pathData="M35.5,30.5 h2 v6 h-2 z" />
+</vector>

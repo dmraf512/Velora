@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="quick_expense"
+        android:enabled="true"
+        android:icon="@drawable/ic_velora_mark"
+        android:shortcutShortLabel="@string/shortcut_quick_expense_short"
+        android:shortcutLongLabel="@string/shortcut_quick_expense_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.aistudio.velora.kxwzfq"
+            android:targetClass="com.example.MainActivity">
+            <extra android:name="velora_shortcut_action" android:value="quick_expense" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="scan_receipt"
+        android:enabled="true"
+        android:icon="@drawable/ic_velora_mark"
+        android:shortcutShortLabel="@string/shortcut_scan_receipt_short"
+        android:shortcutLongLabel="@string/shortcut_scan_receipt_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.aistudio.velora.kxwzfq"
+            android:targetClass="com.example.MainActivity">
+            <extra android:name="velora_shortcut_action" android:value="scan_receipt" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="net_worth"
+        android:enabled="true"
+        android:icon="@drawable/ic_velora_mark"
+        android:shortcutShortLabel="@string/shortcut_net_worth_short"
+        android:shortcutLongLabel="@string/shortcut_net_worth_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.aistudio.velora.kxwzfq"
+            android:targetClass="com.example.MainActivity">
+            <extra android:name="velora_shortcut_action" android:value="net_worth" />
+        </intent>
+    </shortcut>
+</shortcuts>

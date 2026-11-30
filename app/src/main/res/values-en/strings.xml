@@ -1,0 +1,166 @@
+<resources>
+    <string name="app_name">VELORA</string>
+    <string name="tagline">Exclusive Personal Wealth Management</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_transactions">Transactions</string>
+    <string name="nav_wealth_hub">Wealth Hub</string>
+    <string name="nav_investments">Investments</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Dashboard -->
+    <string name="total_net_worth">Total Net Worth</string>
+    <string name="available_money">Available Liquid Money</string>
+    <string name="total_liabilities">Total Liabilities &amp; Debt</string>
+    <string name="investment_portfolio">Investment Portfolio</string>
+    <string name="monthly_cash_flow">Monthly Cash Flow</string>
+    <string name="income">Income</string>
+    <string name="expense">Expense</string>
+    <string name="net_cash_flow">Net Surplus</string>
+    <string name="savings_rate">Savings Rate</string>
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="see_all">See All</string>
+    <string name="hide_balance">Hide Balance</string>
+    <string name="show_balance">Show Balance</string>
+    <string name="no_transactions_yet">No transactions recorded yet</string>
+    <string name="add_first_transaction">Start recording your first transaction using the plus button.</string>
+
+    <!-- Speed Dial FAB -->
+    <string name="action_add_income">Add Income</string>
+    <string name="action_add_expense">Add Expense</string>
+    <string name="action_transfer">Internal Transfer</string>
+    <string name="action_pay_debt">Pay Debt / Bill</string>
+    <string name="action_buy_investment">Buy Investment</string>
+    <string name="action_sell_investment">Sell Investment</string>
+
+    <!-- Accounts -->
+    <string name="accounts">Accounts List</string>
+    <string name="add_account">Add Account</string>
+    <string name="edit_account">Edit Account</string>
+    <string name="account_name">Account Name</string>
+    <string name="account_type">Account Type</string>
+    <string name="account_initial_balance">Opening Balance</string>
+    <string name="bank_account">Bank Account</string>
+    <string name="cash">Cash</string>
+    <string name="ewallet">E-Wallet</string>
+    <string name="liability">Liability / Debt (Credit Card / PayLater)</string>
+    <string name="account_deleted_prefix">Deleted Account (%s)</string>
+
+    <!-- Transaction Form -->
+    <string name="title_or_desc">Title / Description</string>
+    <string name="amount">Amount (Rp)</string>
+    <string name="date">Date</string>
+    <string name="source_account">Source Account</string>
+    <string name="destination_account">Destination Account</string>
+    <string name="category">Category</string>
+    <string name="notes_optional">Notes (Optional)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="filter">Filter</string>
+    <string name="search">Search transactions...</string>
+
+    <!-- Investments -->
+    <string name="stocks">Stocks (IDX)</string>
+    <string name="mutual_funds">Mutual Funds</string>
+    <string name="investment_ledger">Investment Transaction Ledger</string>
+    <string name="ticker">Stock Ticker</string>
+    <string name="company_name">Company Name</string>
+    <string name="lots">Number of Lots (1 lot = 100 shares)</string>
+    <string name="price_per_share">Price per Share (Rp)</string>
+    <string name="units">Number of Units</string>
+    <string name="nav_per_unit">NAV per Unit (Rp)</string>
+    <string name="fee">Transaction Fee / Broker Fee (Rp)</string>
+    <string name="unrealized_pl">Unrealized Gain / Loss</string>
+    <string name="realized_pl">Realized Gain / Loss</string>
+    <string name="update_market_price">Update Market Price</string>
+    <string name="latest_price">Latest Market Price (Rp)</string>
+    <string name="market_value">Market Value</string>
+    <string name="avg_cost">Average Cost</string>
+
+    <!-- Budgets & Analytics -->
+    <string name="budgets">Monthly Budgets</string>
+    <string name="set_budget">Set Budget</string>
+    <string name="budget_spent">Spent: %1$s of %2$s (%3$d%%)</string>
+    <string name="budget_remaining">Remaining: %s</string>
+    <string name="budget_exceeded">Exceeded budget by %s!</string>
+    <string name="expense_breakdown">Expense Breakdown</string>
+    <string name="income_vs_expense">Income vs Expense</string>
+    <string name="net_worth_growth">Net Worth Growth</string>
+    <string name="financial_insights">Financial Insights</string>
+
+    <!-- Security & PIN -->
+    <string name="enter_pin">Enter Your 6-Digit PIN</string>
+    <string name="create_pin">Create 6-Digit Security PIN</string>
+    <string name="confirm_pin">Confirm Your 6-Digit PIN</string>
+    <string name="pin_mismatch">PINs do not match. Please try again.</string>
+    <string name="pin_incorrect">Incorrect PIN. Please try again.</string>
+    <string name="pin_setup_success">Security PIN successfully set.</string>
+    <string name="skip_for_now">Skip for now</string>
+    <string name="use_biometrics">Unlock with Biometrics / Fingerprint</string>
+    <string name="security_pin">Security PIN</string>
+    <string name="change_pin">Change PIN</string>
+    <string name="disable_pin">Disable PIN</string>
+
+    <!-- Backup & Restore -->
+    <string name="backup_restore">Backup &amp; Restore</string>
+    <string name="create_backup">Create Encrypted Backup</string>
+    <string name="restore_backup">Restore from Backup File</string>
+    <string name="backup_passphrase">Backup Encryption Passphrase</string>
+    <string name="backup_passphrase_hint">Enter passphrase to encrypt the backup file</string>
+    <string name="backup_success">Encrypted backup created successfully.</string>
+    <string name="restore_success">Data successfully restored without duplicates.</string>
+    <string name="restore_warning">Data restoration validates backup integrity and safely merges your records.</string>
+
+    <!-- Reports & Export -->
+    <string name="reports_export">Reports &amp; Export</string>
+    <string name="export_pdf">Export PDF Report</string>
+    <string name="export_excel">Export Spreadsheet (.xlsx / Excel)</string>
+    <string name="export_csv">Export CSV Data File</string>
+    <string name="report_period">Report Period</string>
+    <string name="daily">Daily</string>
+    <string name="weekly">Weekly</string>
+    <string name="monthly">Monthly</string>
+    <string name="yearly">Yearly</string>
+
+    <!-- Settings -->
+    <string name="theme">Display Theme</string>
+    <string name="dark_mode">Dark Mode (Luxury &amp; Exclusive)</string>
+    <string name="light_mode">Light Mode (Crisp &amp; Clean)</string>
+    <string name="language">Language / Bahasa</string>
+    <string name="currency">Currency (Indonesian Rupiah)</string>
+    <string name="app_info">Application Info</string>
+    <string name="version">Version 2.0.3 (Wealth OS)</string>
+    <string name="privacy_guarantee">100% Offline &amp; Locally Encrypted</string>
+
+    <!-- v1.1.0 Investments & Analytics -->
+    <string name="tab_overview">Overview</string>
+    <string name="tab_stocks">Stocks</string>
+    <string name="tab_funds">Funds</string>
+    <string name="tab_ledger">Ledger</string>
+    <string name="record_dividend">Record Dividend</string>
+    <string name="investment_allocation">Investment Allocation</string>
+    <string name="investment_performance">Investment Performance</string>
+    <string name="market_sync_title">Market Price Sync</string>
+    <string name="sync_now">Sync Now</string>
+    <string name="export_stock_portfolio">Export Stock Portfolio</string>
+    <string name="export_fund_portfolio">Export Mutual Fund Portfolio</string>
+
+    <!-- v1.3.0 Reminders & New Modules -->
+    <string name="bill_reminder_channel_name">Bill &amp; Subscription Reminders</string>
+    <string name="bill_reminder_channel_desc">Daily local alerts for upcoming and overdue recurring bills.</string>
+
+    <!-- v2.0.0 Widgets, Shortcuts & Alerts -->
+    <string name="widget_description">VELORA Net Worth &amp; Safe-to-Spend Summary</string>
+    <string name="widget_safe_to_spend">Safe to Spend</string>
+    <string name="widget_quick_log">+ Log</string>
+    <string name="shortcut_quick_expense_short">Quick Log</string>
+    <string name="shortcut_quick_expense_long">Log Quick Expense</string>
+    <string name="shortcut_scan_receipt_short">Scan Receipt</string>
+    <string name="shortcut_scan_receipt_long">Scan Receipt (Offline OCR)</string>
+    <string name="shortcut_net_worth_short">Net Worth</string>
+    <string name="shortcut_net_worth_long">Open Net Worth Overview</string>
+</resources>

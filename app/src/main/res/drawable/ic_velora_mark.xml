@@ -1,0 +1,53 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Subtle dark-gold shadow edge for crisp visibility in both Light and Dark themes -->
+    <path
+        android:pathData="M7.2,10.5 L15.0,10.5 L24.0,31.2 L33.0,10.5 L40.8,10.5 L26.5,41.0 L21.5,41.0 Z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#6E5312"
+        android:fillColor="#00000000" />
+
+    <!-- Primary Outer Champagne-Gold Architectural V Crest -->
+    <path
+        android:pathData="M7.2,10.5 L15.0,10.5 L24.0,31.2 L33.0,10.5 L40.8,10.5 L26.5,41.0 L21.5,41.0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="8"
+                android:startY="10"
+                android:endX="40"
+                android:endY="41">
+                <item android:offset="0.0" android:color="#F3D578" />
+                <item android:offset="0.48" android:color="#D4AF37" />
+                <item android:offset="1.0" android:color="#9C781C" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Precision Chevron Cutout / Highlight -->
+    <path
+        android:pathData="M18.2,10.5 L22.2,10.5 L24.0,15.6 L25.8,10.5 L29.8,10.5 L25.4,22.2 L22.6,22.2 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="18"
+                android:startY="10"
+                android:endX="30"
+                android:endY="22">
+                <item android:offset="0.0" android:color="#FFF2B2" />
+                <item android:offset="1.0" android:color="#C59B27" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Facet specular highlight on left wing -->
+    <path
+        android:pathData="M7.2,10.5 L11.1,10.5 L24.0,38.0 L21.5,41.0 Z"
+        android:fillColor="#FFF5C8"
+        android:fillAlpha="0.28" />
+</vector>

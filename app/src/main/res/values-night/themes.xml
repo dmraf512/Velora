@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyApplication" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/velora_obsidian_bg</item>
+    </style>
+
+    <style name="Theme.Velora.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/velora_obsidian_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_velora_mark</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/velora_obsidian_bg</item>
+        <item name="postSplashScreenTheme">@style/Theme.MyApplication</item>
+    </style>
+</resources>

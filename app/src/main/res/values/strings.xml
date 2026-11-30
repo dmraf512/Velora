@@ -1,0 +1,166 @@
+<resources>
+    <string name="app_name">VELORA</string>
+    <string name="tagline">Manajemen Keuangan Pribadi Eksklusif</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_transactions">Riwayat</string>
+    <string name="nav_wealth_hub">Wealth Hub</string>
+    <string name="nav_investments">Investasi</string>
+    <string name="nav_analytics">Analisis</string>
+    <string name="nav_settings">Pengaturan</string>
+
+    <!-- Dashboard -->
+    <string name="total_net_worth">Total Kekayaan Bersih</string>
+    <string name="available_money">Uang Kas &amp; Likuid</string>
+    <string name="total_liabilities">Total Liabilitas &amp; Hutang</string>
+    <string name="investment_portfolio">Portofolio Investasi</string>
+    <string name="monthly_cash_flow">Arus Kas Bulan Ini</string>
+    <string name="income">Pemasukan</string>
+    <string name="expense">Pengeluaran</string>
+    <string name="net_cash_flow">Surplus Kas</string>
+    <string name="savings_rate">Rasio Tabungan</string>
+    <string name="recent_transactions">Transaksi Terkini</string>
+    <string name="see_all">Lihat Semua</string>
+    <string name="hide_balance">Sembunyikan Saldo</string>
+    <string name="show_balance">Tampilkan Saldo</string>
+    <string name="no_transactions_yet">Belum ada transaksi tercatat</string>
+    <string name="add_first_transaction">Mulai catat transaksi pertama Anda melalui tombol tambah.</string>
+
+    <!-- Speed Dial FAB -->
+    <string name="action_add_income">Catat Pemasukan</string>
+    <string name="action_add_expense">Catat Pengeluaran</string>
+    <string name="action_transfer">Transfer Antar Akun</string>
+    <string name="action_pay_debt">Bayar Hutang / Tagihan</string>
+    <string name="action_buy_investment">Beli Investasi</string>
+    <string name="action_sell_investment">Jual Investasi</string>
+
+    <!-- Accounts -->
+    <string name="accounts">Daftar Akun</string>
+    <string name="add_account">Tambah Akun</string>
+    <string name="edit_account">Ubah Akun</string>
+    <string name="account_name">Nama Akun</string>
+    <string name="account_type">Tipe Akun</string>
+    <string name="account_initial_balance">Saldo Awal</string>
+    <string name="bank_account">Rekening Bank</string>
+    <string name="cash">Uang Tunai</string>
+    <string name="ewallet">E-Wallet</string>
+    <string name="liability">Liabilitas / Hutang (Kartu Kredit / PayLater)</string>
+    <string name="account_deleted_prefix">Akun Dihapus (%s)</string>
+
+    <!-- Transaction Form -->
+    <string name="title_or_desc">Judul / Keterangan</string>
+    <string name="amount">Nominal (Rp)</string>
+    <string name="date">Tanggal</string>
+    <string name="source_account">Akun Sumber</string>
+    <string name="destination_account">Akun Tujuan</string>
+    <string name="category">Kategori</string>
+    <string name="notes_optional">Catatan (Opsional)</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+    <string name="edit">Ubah</string>
+    <string name="filter">Filter</string>
+    <string name="search">Cari transaksi...</string>
+
+    <!-- Investments -->
+    <string name="stocks">Saham (IDX)</string>
+    <string name="mutual_funds">Reksa Dana</string>
+    <string name="investment_ledger">Buku Transaksi Investasi</string>
+    <string name="ticker">Kode Saham (Ticker)</string>
+    <string name="company_name">Nama Perusahaan</string>
+    <string name="lots">Jumlah Lot (1 lot = 100 lembar)</string>
+    <string name="price_per_share">Harga per Lembar (Rp)</string>
+    <string name="units">Jumlah Unit</string>
+    <string name="nav_per_unit">NAB per Unit (Rp)</string>
+    <string name="fee">Biaya Transaksi / Broker Fee (Rp)</string>
+    <string name="unrealized_pl">Keuntungan / Kerugian Belum Terealisasi</string>
+    <string name="realized_pl">Keuntungan / Kerugian Terealisasi</string>
+    <string name="update_market_price">Perbarui Harga Pasar</string>
+    <string name="latest_price">Harga Pasar Terkini (Rp)</string>
+    <string name="market_value">Nilai Pasar</string>
+    <string name="avg_cost">Biaya Rata-Rata</string>
+
+    <!-- Budgets & Analytics -->
+    <string name="budgets">Anggaran Bulanan</string>
+    <string name="set_budget">Atur Anggaran</string>
+    <string name="budget_spent">Terpakai: %1$s dari %2$s (%3$d%%)</string>
+    <string name="budget_remaining">Sisa: %s</string>
+    <string name="budget_exceeded">Melebihi anggaran sebesar %s!</string>
+    <string name="expense_breakdown">Distribusi Pengeluaran</string>
+    <string name="income_vs_expense">Pemasukan vs Pengeluaran</string>
+    <string name="net_worth_growth">Pertumbuhan Kekayaan Bersih</string>
+    <string name="financial_insights">Wawasan Keuangan</string>
+
+    <!-- Security & PIN -->
+    <string name="enter_pin">Masukkan 6-Digit PIN Anda</string>
+    <string name="create_pin">Buat 6-Digit PIN Keamanan</string>
+    <string name="confirm_pin">Konfirmasi 6-Digit PIN Anda</string>
+    <string name="pin_mismatch">PIN tidak cocok. Silakan coba lagi.</string>
+    <string name="pin_incorrect">PIN salah. Silakan coba lagi.</string>
+    <string name="pin_setup_success">PIN berhasil diatur.</string>
+    <string name="skip_for_now">Lewati untuk sekarang</string>
+    <string name="use_biometrics">Buka dengan Biometrik / Sidik Jari</string>
+    <string name="security_pin">Keamanan PIN</string>
+    <string name="change_pin">Ubah PIN</string>
+    <string name="disable_pin">Nonaktifkan PIN</string>
+
+    <!-- Backup & Restore -->
+    <string name="backup_restore">Cadangan &amp; Pemulihan</string>
+    <string name="create_backup">Buat Cadangan Terenkripsi</string>
+    <string name="restore_backup">Pulihkan dari File Cadangan</string>
+    <string name="backup_passphrase">Kata Sandi Enkripsi Cadangan</string>
+    <string name="backup_passphrase_hint">Masukkan kata sandi untuk mengenkripsi file cadangan</string>
+    <string name="backup_success">Cadangan terenkripsi berhasil dibuat.</string>
+    <string name="restore_success">Data berhasil dipulihkan tanpa duplikasi.</string>
+    <string name="restore_warning">Pemulihan data akan memvalidasi integritas file cadangan dan menggabungkan data Anda secara aman.</string>
+
+    <!-- Reports & Export -->
+    <string name="reports_export">Laporan &amp; Ekspor</string>
+    <string name="export_pdf">Ekspor Laporan PDF</string>
+    <string name="export_excel">Ekspor Spreadsheet (.xlsx / Excel)</string>
+    <string name="export_csv">Ekspor File Data CSV</string>
+    <string name="report_period">Periode Laporan</string>
+    <string name="daily">Harian</string>
+    <string name="weekly">Mingguan</string>
+    <string name="monthly">Bulanan</string>
+    <string name="yearly">Tahunan</string>
+
+    <!-- Settings -->
+    <string name="theme">Tema Tampilan</string>
+    <string name="dark_mode">Mode Gelap (Mewah &amp; Eksklusif)</string>
+    <string name="light_mode">Mode Terang (Bersih &amp; Terang)</string>
+    <string name="language">Bahasa / Language</string>
+    <string name="currency">Mata Uang (Rupiah Indonesia)</string>
+    <string name="app_info">Informasi Aplikasi</string>
+    <string name="version">Versi 2.0.3 (Wealth OS)</string>
+    <string name="privacy_guarantee">100% Offline &amp; Terenkripsi Lokal</string>
+
+    <!-- v1.1.0 Investments & Analytics -->
+    <string name="tab_overview">Ringkasan</string>
+    <string name="tab_stocks">Saham</string>
+    <string name="tab_funds">Reksa Dana</string>
+    <string name="tab_ledger">Buku</string>
+    <string name="record_dividend">Catat Dividen</string>
+    <string name="investment_allocation">Alokasi Investasi</string>
+    <string name="investment_performance">Performa Investasi</string>
+    <string name="market_sync_title">Sinkronisasi Harga Pasar</string>
+    <string name="sync_now">Sinkronkan Sekarang</string>
+    <string name="export_stock_portfolio">Ekspor Portofolio Saham</string>
+    <string name="export_fund_portfolio">Ekspor Portofolio Reksa Dana</string>
+
+    <!-- v1.3.0 Reminders & New Modules -->
+    <string name="bill_reminder_channel_name">Pengingat Tagihan &amp; Langganan</string>
+    <string name="bill_reminder_channel_desc">Notifikasi lokal harian untuk tagihan jatuh tempo dan terlambat.</string>
+
+    <!-- v2.0.0 Widgets, Shortcuts & Alerts -->
+    <string name="widget_description">Ringkasan Kekayaan Bersih &amp; Safe-to-Spend VELORA</string>
+    <string name="widget_safe_to_spend">Aman Dibelanjakan</string>
+    <string name="widget_quick_log">+ Catat</string>
+    <string name="shortcut_quick_expense_short">Catat Cepat</string>
+    <string name="shortcut_quick_expense_long">Catat Pengeluaran Cepat</string>
+    <string name="shortcut_scan_receipt_short">Pindai Struk</string>
+    <string name="shortcut_scan_receipt_long">Pindai Struk Belanja (OCR)</string>
+    <string name="shortcut_net_worth_short">Kekayaan</string>
+    <string name="shortcut_net_worth_long">Buka Ringkasan Kekayaan</string>
+</resources>
