@@ -1,22 +1,104 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
 
-# Run and deploy your AI Studio app
+# VELORA
 
-This contains everything you need to run your app locally.
+**Personal Finance Management Application**
 
-View your app in AI Studio: https://ai.studio/apps/ebdb6487-5019-415c-827b-3ab42b79e7df
+VELORA is an Android application designed to help manage personal finances through a simple, organized, and intuitive experience.
 
-## Run Locally
+The application brings together everyday financial management, investment tracking, budgeting, and financial insights in one place.
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+## Overview
 
+VELORA is built to make personal financial management easier by providing tools to:
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
-7. If you have already published your app in AI Studio, please [request upload key reset](https://support.google.com/googleplay/android-developer/answer/9842756#zippy=%2Crequest-an-upload-key-reset) in Google Play Console.
+- Track income and expenses.
+- Manage budgets and recurring bills.
+- Monitor savings goals.
+- Track investment portfolios, including stocks and mutual funds.
+- Review cash flow and financial performance.
+- Generate financial reports.
+- Monitor overall financial health.
+
+## Technology Stack
+
+- **Language:** Kotlin
+- **UI:** Jetpack Compose
+- **Design System:** Material 3
+- **Database:** Room
+- **Local Storage:** DataStore
+- **Background Tasks:** WorkManager
+- **Architecture:** MVVM
+
+## Getting Started
+
+### Requirements
+
+- Android Studio
+- Android SDK
+- JDK compatible with the project Gradle configuration
+
+### Setup
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/dmraf512/Velora.git
+   ```
+
+2. Open the project in Android Studio.
+
+3. Wait for Gradle synchronization to complete.
+
+4. Connect an Android device or start an emulator.
+
+5. Build and run the application.
+
+### Build APK
+
+To generate a debug APK:
+
+```bash
+./gradlew assembleDebug
+```
+
+On Windows:
+
+```powershell
+.\gradlew.bat assembleDebug
+```
+
+The generated APK will be located at:
+
+```text
+app/build/outputs/apk/debug/app-debug.apk
+```
+
+## Project Structure
+
+```text
+VELORA/
+├── app/
+│   └── src/
+│       ├── main/
+│       │   ├── java/
+│       │   └── res/
+│       └── test/
+├── gradle/
+├── build.gradle.kts
+├── settings.gradle.kts
+└── README.md
+```
+
+## Development Notes
+
+- VELORA is designed around local-first financial data management.
+- User financial records are stored locally.
+- Database migrations are used to maintain compatibility across application updates.
+- Application updates should preserve existing user data.
+- Sensitive configuration and signing credentials should not be committed to the repository.
+
+## License
+
+All rights reserved.
+
+Copyright © 2026 Dwi Muhammad Raffi.
